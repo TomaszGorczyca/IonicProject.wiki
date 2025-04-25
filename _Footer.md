@@ -1,0 +1,1 @@
+This app was made using angular and ionic where you can browse through different types of shoes and clothing's and if any of the shoes or clothing you are interested in you can like them or even view them more in depth
